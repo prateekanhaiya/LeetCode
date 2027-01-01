@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/prateekanhaiya/LeetCode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/prateekanhaiya/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prateekanhaiya/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/prateekanhaiya/LeetCode/tree/master/3934-smallest-unique-subarray) |
@@ -329,4 +330,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/prateekanhaiya/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prateekanhaiya/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
